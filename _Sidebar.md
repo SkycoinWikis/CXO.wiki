@@ -5,8 +5,13 @@
 **Changelog**
 ***
 **Get Started**
+[Installation](./installation)
 ***
-[**Basics**](./basics)
+**Basics**
+[Base](./base)
+[Deep](./deep)
+[Data Encoding](./data-encoding)
+[References Encoding](./references-encoding)
 ***
 **Tutorials**
 ***

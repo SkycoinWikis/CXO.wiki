@@ -4,9 +4,9 @@
 **Roadmap**\
 **Changelog**
 ***
-**Getting Started**
+**Get Started**
 ***
-**Basics**
+[**Basics**](./basics)
 ***
 **Tutorials**
 ***

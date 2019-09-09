@@ -33,4 +33,8 @@ The CXO is objects system, goal of which is sharing any objects. The CXO is low 
 
 
 <a id="social-networks"> <img  src="../../Images/blob/master/banners/social-networks.png?raw=true" alt="Social Networks"> </a>
-<a href="https://t.me/SkycoinCXO"> <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Telegram_2019_Logo.svg/512px-Telegram_2019_Logo.svg.png" width="30"></a>
+
+### Telegram
+
+* [SkycoinCXO](https://t.me/SkycoinCXO)
+* [Skycoincxorus](https://https://t.me/skycoincxorus)

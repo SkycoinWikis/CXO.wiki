@@ -4,13 +4,13 @@
 **Roadmap**\
 **Changelog**
 ***
-**Get Started**
+**Get Started**\
 [Installation](./installation)
 ***
-**Basics**
-[Base](./base)
-[Deep](./deep)
-[Data Encoding](./data-encoding)
+**Basics**\
+[Base](./base)\
+[Deep](./deep)\
+[Data Encoding](./data-encoding)\
 [References Encoding](./references-encoding)
 ***
 **Tutorials**

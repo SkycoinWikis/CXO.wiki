@@ -1,5 +1,5 @@
 ![CXO](../../Images/blob/master/headers/cxo.png?raw=true)
-[**HOME**](../../SkycoinProject/wiki) » [**CX**](../../CX/wiki) » [**CXO**](./) » **Installation**
+[**HOME**](../../SkycoinProject/wiki) » [**CX**](../../CX/wiki) » [**CXO**](./) » **INSTALLATION**
 
 # Installation and Version
 

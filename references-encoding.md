@@ -1,6 +1,8 @@
 ![CXO](../../Images/blob/master/headers/cxo.png?raw=true)
 [**HOME**](../../SkycoinProject/wiki) » [**CX**](../../CX/wiki) » [**CXO**](./) » **REFERENCES ENCODING**
 
+# Reference Encoding
+
 There are `Ref`, `Refs` and `Dynamic` references. Where
 
 - `Ref` points to single obejct

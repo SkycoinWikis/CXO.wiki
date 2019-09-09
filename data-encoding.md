@@ -1,7 +1,11 @@
 ![CXO](../../Images/blob/master/headers/cxo.png?raw=true)
 [**HOME**](../../SkycoinProject/wiki) » [**CX**](../../CX/wiki) » [**CXO**](./) » **DATA ENCODING**
 
-Encoding using the [Skycoin Binary Encoding Format](https://github.com/skycoin/skycoin/wiki/Skycoin-Binary-Encoding-Format)
+> TODO update link when Skycoin/wiki is finished
+
+# Data Encoding
+
+Encoding using the [Skycoin Binary Encoding Format] (https://github.com/skycoin/skycoin/wiki/Skycoin-Binary-Encoding-Format)
 
 ## Data
 

@@ -1,5 +1,5 @@
-![Skywire](../../Images/blob/master/headers/skywire.png?raw=true)
-[**HOME**](../../SkycoinProject/wiki) » [**SOFTWARE**](../../SkycoinProject/wiki#software) » [**SKYWIRE**](./) » **ARCHITECTURE**
+![CXO](../../Images/blob/master/headers/cxo.png?raw=true)
+[**HOME**](../../SkycoinProject/wiki) » [**CX**](../../CX/wiki) » [**CXO**](./) » **BASE**
 
 # Base
 

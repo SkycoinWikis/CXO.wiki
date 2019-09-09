@@ -18,9 +18,9 @@ The CXO is objects system, goal of which is sharing any objects. The CXO is low 
 
 <a id="basics"> <img  src="../../Images/blob/master/banners/basics.png?raw=true" alt="Basics"> </a>
 
-* [Base](./base)\
-* [Deep](./deep)\
-* [Data Encoding](./data-encoding)\
+* [Base](./base)
+* [Deep](./deep)
+* [Data Encoding](./data-encoding)
 * [References Encoding](./references-encoding)
 
 <a id="tutorials"> <img  src="../../Images/blob/master/banners/tutorials.png?raw=true" alt="Tutorials"> </a>

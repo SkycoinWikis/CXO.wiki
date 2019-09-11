@@ -1,9 +1,5 @@
 [**HOME**](../../SkycoinProject/wiki) » [**CX**](../../CX/wiki) » [**CXO**](./)
 ***
-
-**Roadmap**\
-**Changelog**
-***
 **Get Started**\
 [Installation](./installation)
 ***

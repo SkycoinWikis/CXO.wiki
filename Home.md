@@ -1,5 +1,5 @@
 ![CXO](../../Images/blob/master/headers/cxo.png?raw=true)
-[**HOME**](../../SkycoinProject/wiki) » [**CX**](../../CX/wiki) » **CXO**
+[**HOME**](../../SkycoinProject/wiki) » [**SOFTWARE**](../../SkycoinProject/wiki#software) » **CXO**
 
 #  Welcome to the CXO wiki!
 

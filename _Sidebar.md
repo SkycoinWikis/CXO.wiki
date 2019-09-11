@@ -1,4 +1,4 @@
-[**HOME**](../../SkycoinProject/wiki) » [**CX**](../../CX/wiki) » [**CXO**](./)
+[**HOME**](../../SkycoinProject/wiki) » [**SOFTWARE**](../../SkycoinProject/wiki#software) » [**CXO**](./)
 ***
 **Get Started**\
 [Installation](./installation)

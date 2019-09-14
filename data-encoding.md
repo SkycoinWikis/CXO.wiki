@@ -24,10 +24,10 @@ That is obvious.
 See [LittleEndian](http://godoc.org/encoding/binary#LittleEndian) and
 [ByteOrder](http://godoc.org/encoding/binary#ByteOrder) of [`encoding/binary`](https://godoc.org/encoding/binary)
 
-### Float32, Flaot64
+### Float32, Float64
 
 For float point number used [IEEE 754](https://en.wikipedia.org/wiki/IEEE_754) binary representation.
-Short wrods: `float` -> `uint` -> `bytes (little-endian)`
+Short words: `float` -> `uint` -> `bytes (little-endian)`
 
 - float32 - 4 byte
 - float64 - 8 byte

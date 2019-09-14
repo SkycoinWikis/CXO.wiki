@@ -31,7 +31,9 @@ The CXO is objects system, goal of which is sharing any objects. The CXO is low 
 
 <a id="open-source-projects"> <img  src="../../Images/blob/master/banners/open-source-projects.png?raw=true" alt="Open Source Projects"> </a>
 
-> Here we will link all to us known Open-Source-Projects that use CXO
+### Apps
+
+* [Skycoin BBS](https://github.com/skycoin/bbs)
 
 
 <a id="social-networks"> <img  src="../../Images/blob/master/banners/social-networks.png?raw=true" alt="Social Networks"> </a>

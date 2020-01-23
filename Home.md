@@ -5,8 +5,6 @@
 
 The CXO is objects system, goal of which is sharing any objects. The CXO is low level and designed to build application on top of it. Here you can find everything that will help you to start developing with CXO.
 
-[Github Repository](https://github.com/skycoin/cxo)
-
 # Table of Contents
 * [Get Started](#get-started)
 * [Basics](#basics)
@@ -33,7 +31,7 @@ The CXO is objects system, goal of which is sharing any objects. The CXO is low 
 
 ### Apps
 
-* [Skycoin BBS](https://github.com/skycoin/bbs)
+* [Skycoin BBS](https://github.com/SkycoinProject/bbs)
 
 
 <a id="social-networks"> <img  src="../../Images/blob/master/banners/social-networks.png?raw=true" alt="Social Networks"> </a>

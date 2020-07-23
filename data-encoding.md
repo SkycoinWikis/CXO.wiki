@@ -5,7 +5,7 @@
 
 # Data Encoding
 
-Encoding using the [Skycoin Binary Encoding Format] (https://github.com/skycoin/skycoin/wiki/Skycoin-Binary-Encoding-Format)
+Encoding using the [Skycoin Binary Encoding Format](https://github.com/SkycoinProject/skycoin/wiki/Skycoin-Binary-Encoding-Format)
 
 ## Data
 
